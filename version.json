@@ -1,0 +1,17 @@
+{
+  "dataVersion": 1,
+  "dataUrl": "https://danilo2710.github.io/tv/himnos_data.json",
+  "dataNotes": "Base completa de 1,020 himnos verificados y corregidos según HimnarioMR.pdf.",
+  "android": {
+    "versionCode": 10100,
+    "versionName": "1.1.0",
+    "apkUrl": "https://danilo2710.github.io/tv/HimnarioMR.apk",
+    "notes": "• Botón Atrás ahora regresa al buscador principal por título sin cerrar el app.\n• Actualización automática de letras en segundo plano.\n• Descarga e instalación directa de nuevas versiones desde la aplicación.\n• 627 himnos revisados y corregidos según HimnarioMR.pdf.",
+    "forceUpdate": false
+  },
+  "ios": {
+    "versionName": "1.1.0",
+    "ipaUrl": "https://danilo2710.github.io/tv/HimnarioMR.ipa",
+    "notes": "• Actualización automática de letras en segundo plano.\n• Navegación mejorada y aviso directo de nuevas versiones.\n• 627 himnos revisados y corregidos según HimnarioMR.pdf."
+  }
+}
