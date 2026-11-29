@@ -1,17 +1,17 @@
 {
-  "dataVersion": 2,
+  "dataVersion": 1,
   "dataUrl": "https://danilo2710.github.io/tv/himnos_data.json",
-  "dataNotes": "Simulación Rev. 2: prueba de actualización automática de himnos.",
+  "dataNotes": "Base completa de 1,020 himnos verificados y corregidos según HimnarioMR.pdf.",
   "android": {
-    "versionCode": 10200,
-    "versionName": "1.2.0",
+    "versionCode": 10100,
+    "versionName": "1.1.0",
     "apkUrl": "https://danilo2710.github.io/tv/HimnarioMR.apk",
-    "notes": "• [SIMULACIÓN v1.2.0] Así verán tus usuarios el aviso cuando publiques una mejora.\n• Al tocar \"Descargar y Actualizar\" se descarga el APK directo con barra de progreso.\n• Además, la base de letras subió silenciosamente a Rev. 2.",
+    "notes": "• Botón Atrás ahora regresa al buscador principal por título sin cerrar el app.\n• Actualización automática de letras en segundo plano.\n• Descarga e instalación directa de nuevas versiones desde la aplicación.\n• 627 himnos revisados y corregidos según HimnarioMR.pdf.",
     "forceUpdate": false
   },
   "ios": {
-    "versionName": "1.2.0",
+    "versionName": "1.1.0",
     "ipaUrl": "https://danilo2710.github.io/tv/HimnarioMR.ipa",
-    "notes": "• [SIMULACIÓN v1.2.0] Así verán tus usuarios en iPhone/iPad el aviso de nueva versión.\n• La base de letras ya se actualizó automáticamente a Rev. 2."
+    "notes": "• Actualización automática de letras en segundo plano.\n• Navegación mejorada y aviso directo de nuevas versiones.\n• 627 himnos revisados y corregidos según HimnarioMR.pdf."
   }
 }
