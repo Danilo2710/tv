@@ -6,12 +6,12 @@
     "versionCode": 10200,
     "versionName": "1.2.0",
     "apkUrl": "https://danilo2710.github.io/tv/HimnarioMR.apk",
-    "notes": "• Nueva generación de la aplicación migrada a Flutter para mayor fluidez y estabilidad.\n• Botón Atrás optimizado: regresa al buscador principal antes de salir.\n• Reproducción de audio en segundo plano, partituras con zoom y modo proyección PPT.\n• Sincronización automática de letras y actualizaciones directas desde la aplicación.",
+    "notes": "• Mayor rapidez, fluidez y estabilidad en toda la aplicación.\n• Interfaz optimizada para una lectura y navegación más cómoda en móviles y tablets.\n• Botón Atrás mejorado: regresa al buscador principal antes de salir.\n• Reproducción de audio en segundo plano, partituras con zoom y modo proyección PPT.\n• Sincronización automática de letras y actualizaciones directas desde la aplicación.",
     "forceUpdate": false
   },
   "ios": {
     "versionName": "1.2.0",
     "ipaUrl": "https://danilo2710.github.io/tv/HimnarioMR.ipa",
-    "notes": "• Nueva generación de la aplicación migrada a Flutter con diseño nativo y soporte seguro en iPad/iPhone.\n• Reproducción de audio, partituras con zoom, proyección PPT y actualización automática de letras."
+    "notes": "• Mayor rapidez, fluidez y estabilidad con ajuste seguro para pantalla de iPhone e iPad.\n• Reproducción de audio, partituras con zoom, proyección PPT y actualización automática de letras."
   }
 }
