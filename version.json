@@ -3,15 +3,15 @@
   "dataUrl": "https://danilo2710.github.io/tv/himnos_data.json",
   "dataNotes": "Base completa de 1,020 himnos verificados y corregidos según HimnarioMR.pdf.",
   "android": {
-    "versionCode": 10100,
-    "versionName": "1.1.0",
+    "versionCode": 10200,
+    "versionName": "1.2.0",
     "apkUrl": "https://danilo2710.github.io/tv/HimnarioMR.apk",
-    "notes": "• Botón Atrás ahora regresa al buscador principal por título sin cerrar el app.\n• Actualización automática de letras en segundo plano.\n• Descarga e instalación directa de nuevas versiones desde la aplicación.\n• 627 himnos revisados y corregidos según HimnarioMR.pdf.",
+    "notes": "• Nueva generación de la aplicación migrada a Flutter para mayor fluidez y estabilidad.\n• Botón Atrás optimizado: regresa al buscador principal antes de salir.\n• Reproducción de audio en segundo plano, partituras con zoom y modo proyección PPT.\n• Sincronización automática de letras y actualizaciones directas desde la aplicación.",
     "forceUpdate": false
   },
   "ios": {
-    "versionName": "1.1.0",
+    "versionName": "1.2.0",
     "ipaUrl": "https://danilo2710.github.io/tv/HimnarioMR.ipa",
-    "notes": "• Actualización automática de letras en segundo plano.\n• Navegación mejorada y aviso directo de nuevas versiones.\n• 627 himnos revisados y corregidos según HimnarioMR.pdf."
+    "notes": "• Nueva generación de la aplicación migrada a Flutter con diseño nativo y soporte seguro en iPad/iPhone.\n• Reproducción de audio, partituras con zoom, proyección PPT y actualización automática de letras."
   }
 }
