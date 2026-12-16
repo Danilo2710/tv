@@ -1,17 +1,17 @@
 {
-  "dataVersion": 1,
-  "dataUrl": "https://danilo2710.github.io/tv/himnos_data.json",
-  "dataNotes": "Base completa de 1,020 himnos verificados y corregidos según HimnarioMR.pdf.",
-  "android": {
-    "versionCode": 10200,
-    "versionName": "1.2.0",
-    "apkUrl": "https://danilo2710.github.io/tv/HimnarioMR.apk",
-    "notes": "• Mayor rapidez, fluidez y estabilidad en toda la aplicación.\n• Interfaz optimizada para una lectura y navegación más cómoda en móviles y tablets.\n• Botón Atrás mejorado: regresa al buscador principal antes de salir.\n• Reproducción de audio en segundo plano, partituras con zoom y modo proyección PPT.\n• Sincronización automática de letras y actualizaciones directas desde la aplicación.",
-    "forceUpdate": false
-  },
-  "ios": {
-    "versionName": "1.2.0",
-    "ipaUrl": "https://danilo2710.github.io/tv/HimnarioMR.ipa",
-    "notes": "• Mayor rapidez, fluidez y estabilidad con ajuste seguro para pantalla de iPhone e iPad.\n• Reproducción de audio, partituras con zoom, proyección PPT y actualización automática de letras."
-  }
+    "dataVersion":  1,
+    "dataUrl":  "https://danilo2710.github.io/tv/himnos_data.json",
+    "dataNotes":  "Base completa de 1,020 himnos verificados y corregidos según HimnarioMR.pdf.",
+    "ios":  {
+                "ipaUrl":  "https://danilo2710.github.io/tv/HimnarioMR.ipa",
+                "versionName":  "1.2.1",
+                "notes":  "• La pantalla ahora permanece activa mientras usas la aplicación, evitando bloqueos por tiempo de espera durante los cantos.\\n• Mejoras generales de estabilidad y fluidez."
+            },
+    "android":  {
+                    "apkUrl":  "https://danilo2710.github.io/tv/HimnarioMR.apk",
+                    "versionCode":  10201,
+                    "versionName":  "1.2.1",
+                    "forceUpdate":  false,
+                    "notes":  "• La pantalla ahora permanece activa mientras usas la aplicación, evitando bloqueos por tiempo de espera durante los cantos.\\n• Mejoras generales de estabilidad y fluidez."
+                }
 }
