@@ -1,17 +1,17 @@
 {
     "dataVersion":  1,
     "dataUrl":  "https://danilo2710.github.io/tv/himnos_data.json",
-    "dataNotes":  "Base completa de 1,020 himnos verificados y corregidos según HimnarioMR.pdf.",
+    "dataNotes":  "Base completa de 1,020 himnos verificados y corregidos segÃºn HimnarioMR.pdf.",
     "ios":  {
                 "ipaUrl":  "https://danilo2710.github.io/tv/HimnarioMR.ipa",
-                "versionName":  "1.2.1",
-                "notes":  "• La pantalla ahora permanece activa mientras usas la aplicación.\n• Se corrigió la visualización del reproductor en la barra de notificaciones.\n• Se ajustó el botón de actualización en el modal para pantallas móviles."
+                "versionName":  "1.3.0",
+                "notes":  "• Nueva sección \u0027Descargas offline\u0027 en el menú para guardar todos los audios (cantados y pistas) y partituras en tu dispositivo.\n• Reproducción de himnos y visualización de partituras sin conexión a internet.\n• Barra de progreso visible durante la descarga con opción para cancelar.\n• Administra el espacio usado: busca, reproduce, visualiza o elimina archivos individuales o por categoría.\n• Reproductor en segundo plano mejorado en la barra de notificaciones y pantalla de bloqueo (Android)."
             },
     "android":  {
                     "apkUrl":  "https://danilo2710.github.io/tv/HimnarioMR.apk",
-                    "versionCode":  10201,
-                    "versionName":  "1.2.1",
+                    "versionCode":  10300,
+                    "versionName":  "1.3.0",
                     "forceUpdate":  false,
-                    "notes":  "• La pantalla ahora permanece activa mientras usas la aplicación.\n• Se corrigió la visualización del reproductor en la barra de notificaciones.\n• Se ajustó el botón de actualización en el modal para pantallas móviles."
+                    "notes":  "• Nueva sección \u0027Descargas offline\u0027 en el menú para guardar todos los audios (cantados y pistas) y partituras en tu dispositivo.\n• Reproducción de himnos y visualización de partituras sin conexión a internet.\n• Barra de progreso visible durante la descarga con opción para cancelar.\n• Administra el espacio usado: busca, reproduce, visualiza o elimina archivos individuales o por categoría.\n• Reproductor en segundo plano mejorado en la barra de notificaciones y pantalla de bloqueo (Android)."
                 }
 }
