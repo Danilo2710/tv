@@ -5,13 +5,13 @@
     "ios":  {
                 "ipaUrl":  "https://danilo2710.github.io/tv/HimnarioMR.ipa",
                 "versionName":  "1.2.1",
-                "notes":  "• La pantalla ahora permanece activa mientras usas la aplicación, evitando bloqueos por tiempo de espera durante los cantos.\\n• Mejoras generales de estabilidad y fluidez."
+                "notes":  "• La pantalla ahora permanece activa mientras usas la aplicación.\n• Se corrigió la visualización del reproductor en la barra de notificaciones.\n• Se ajustó el botón de actualización en el modal para pantallas móviles."
             },
     "android":  {
                     "apkUrl":  "https://danilo2710.github.io/tv/HimnarioMR.apk",
                     "versionCode":  10201,
                     "versionName":  "1.2.1",
                     "forceUpdate":  false,
-                    "notes":  "• La pantalla ahora permanece activa mientras usas la aplicación, evitando bloqueos por tiempo de espera durante los cantos.\\n• Mejoras generales de estabilidad y fluidez."
+                    "notes":  "• La pantalla ahora permanece activa mientras usas la aplicación.\n• Se corrigió la visualización del reproductor en la barra de notificaciones.\n• Se ajustó el botón de actualización en el modal para pantallas móviles."
                 }
 }
